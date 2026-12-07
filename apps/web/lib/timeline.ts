@@ -213,7 +213,6 @@ export const timeline: TimelineEntry[] = [
     kind: "project",
     title: "Flatland (Planilandia)",
     start: "2026-11",
-    end: "present",
     description:
       "A narrative game based on Edwin A. Abbott’s Flatland. Explore how the world looks in one, two and three dimensions in an adaptation made with Claude, Godot and Blender.",
     media: [
@@ -228,11 +227,26 @@ export const timeline: TimelineEntry[] = [
     ],
   },
   {
+    id: "por-el-bien-de-la-trama",
+    kind: "project",
+    title: "Por el bien de la trama",
+    start: "2026-11",
+    description:
+      "A cleaning robot discovers it is inside a game. Its Narrator keeps switching genres, from platforming to kart racing, whenever the story needs a new twist.",
+    media: [
+      { type: "image", src: "/images/projects/por-el-bien-de-la-trama/portada.webp", alt: "The game’s title screen with M0P-1, the orange cleaning robot, in the background." },
+    ],
+    links: [
+      { label: "Play", href: "https://game-experiments.sliplane.app/" },
+      { label: "GitHub", href: "https://github.com/MrRobert91/game-experiments" },
+      { label: "Case study", href: "/projects/por-el-bien-de-la-trama" },
+    ],
+  },
+  {
     id: "rusty-together",
     kind: "project",
     title: "RustyTogether",
     start: "2026-11",
-    end: "present",
     description:
       "A cooperative browser platformer for two: join a private room by code, help each other as small robots and coordinate a shared body. Built with AI assistance and still in progress.",
     media: [
