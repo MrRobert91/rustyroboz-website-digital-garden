@@ -1,0 +1,59 @@
+---
+title: "Flatland (Planilandia)"
+description: "Una aventura narrativa hecha con Claude, Godot y Blender que convierte la novela de Edwin A. Abbott en un juego sobre cómo percibimos otras dimensiones."
+slug: "flatland"
+language: "es"
+type: "project"
+publishedAt: "2026-12-07"
+updatedAt: "2026-12-07"
+tags: ["game-development", "narrative-game", "literary-adaptation", "geometry", "higher-dimensions", "godot", "gdscript", "blender", "claude", "ai-agents", "threejs", "webgl2", "browser", "docker", "sliplane"]
+draft: false
+featured: false
+coverImage: "/images/projects/flatland/espaciolandia.webp"
+readingTime: "3 min"
+status: "active"
+tech: ["Godot 4.7", "GDScript", "Blender", "Claude", "Three.js", "WebGL 2", "Docker", "nginx", "Sliplane"]
+links:
+  Play: "https://flatworld.sliplane.app/"
+  GitHub: "https://github.com/MrRobert91/flatworld"
+  Gameplay trailer: "https://www.youtube.com/watch?v=I0H2YCM6NJU"
+media:
+  - type: youtube
+    id: I0H2YCM6NJU
+    title: "Flatland (Planilandia) | Tráiler de gameplay"
+  - type: image
+    src: /images/projects/flatland/calle-mayor.webp
+    alt: "Capítulo II, La Calle Mayor de Planilandia dibujada a tinta sobre papel cuadriculado."
+  - type: image
+    src: /images/projects/flatland/tiempo-de-los-colores.webp
+    alt: "Capítulo IV, una paleta de colores para pintar las figuras del plano."
+  - type: image
+    src: /images/projects/flatland/linealandia.webp
+    alt: "Capítulo VI, los habitantes de Linealandia se alinean en el único eje por el que pueden moverse."
+  - type: image
+    src: /images/projects/flatland/el-forastero.webp
+    alt: "Capítulo VII, una lámina compara una sección de la Esfera con las de los habitantes del plano."
+  - type: image
+    src: /images/projects/flatland/espaciolandia.webp
+    alt: "Capítulo VIII, el Cuadrado descubre el espacio tridimensional al salir del plano."
+---
+
+[Flatland](https://www.gutenberg.org/ebooks/97), la novela de Edwin A. Abbott de 1884, me gustó mucho por una idea que se me quedó después de leerla. Si a un habitante de un mundo plano le cuesta imaginar un simple «arriba», ¿qué dirección podría existir fuera de las tres que nosotros conocemos? Hice el juego porque me apetecía ponerme en el lugar de ese personaje y descubrir qué cambia cuando, de pronto, puedes mirar en otra dirección.
+
+## Mirar como el Cuadrado
+
+Juegas como el Cuadrado. Desde arriba puedes orientarte por las calles de Planilandia, pero al mirar con sus ojos todo se reduce a una línea. La niebla y las diferencias de claridad te dan pistas para distinguir los ángulos de las figuras que tienes delante. Más adelante, cuando conoces al Rey de Linealandia, eres tú quien intenta explicarle qué hay fuera de su línea. Después llega la Esfera y te toca estar al otro lado de esa conversación.
+
+## Qué es una sección y cómo veríamos un objeto 4D
+
+Una sección es la intersección entre un objeto y el espacio que lo corta. Imagina una pelota que atraviesa una hoja de papel. El primer contacto sería un punto. A medida que la pelota cruza la hoja, la parte que coincide con el papel sería un disco cada vez mayor. Tras pasar el ecuador, el disco se haría más pequeño hasta desaparecer. En la historia, esa sucesión de cortes es la pista que tiene el Cuadrado para entender que la Esfera tiene volumen.
+
+Podemos dar el mismo salto desde nuestro mundo. Si un objeto esférico de cuatro dimensiones espaciales atravesara nuestro espacio tridimensional, su sección aparecería primero como un punto, se convertiría en una bola que crece y después se encogería hasta desaparecer. Cada volumen sería un corte distinto a lo largo de la cuarta dirección espacial. Es esa posibilidad la que me gusta del libro. Una figura que parece cambiar de tamaño ante tus ojos podría ser parte de un objeto que simplemente se mueve en una dirección que no puedes recorrer.
+
+## Cómo hice el juego
+
+Empecé con una versión web en Three.js y luego llevé el guion, los capítulos y las mecánicas a Godot. Trabajé con Claude como asistente de programación durante el desarrollo. En la versión en GDScript usé un shader para calcular qué alcanza a ver el Cuadrado desde el plano. Modelé en Blender los objetos de Espaciolandia y quise que cada mundo pareciera una lámina distinta de un cuaderno de dibujo técnico, con tinta sobre papel cuadriculado para Planilandia, papel de calco para Linealandia y un cianotipo para Espaciolandia.
+
+El repositorio conserva el [prototipo en Three.js](https://github.com/MrRobert91/flatworld/tree/main/web) y la [versión principal en Godot](https://github.com/MrRobert91/flatworld/tree/main/godot). La versión de Godot se exporta a WebGL 2 y un contenedor con nginx sirve esa exportación en Sliplane.
+
+[Jugar en el navegador](https://flatworld.sliplane.app/) · [Ver el tráiler en YouTube](https://www.youtube.com/watch?v=I0H2YCM6NJU) · [Explorar el código en GitHub](https://github.com/MrRobert91/flatworld)

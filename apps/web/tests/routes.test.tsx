@@ -39,10 +39,10 @@ describe("public routes", () => {
         .getAllByRole("heading", { level: 3 })
         .map((heading) => heading.textContent),
     ).toEqual([
+      "Flatland (Planilandia)",
       "RustyTogether",
       "Metamorfosis — El Valle de los Colosos",
       "Moloch Arena",
-      "The Last Observation",
     ]);
     expect(within(latestWork as HTMLElement).queryByText(/susbeer vr experience/i)).not.toBeInTheDocument();
     expect(

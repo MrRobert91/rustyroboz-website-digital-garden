@@ -209,6 +209,25 @@ export function groupTimelineByEra(entries: TimelineEntry[]): TimelineEra[] {
  */
 export const timeline: TimelineEntry[] = [
   {
+    id: "flatland",
+    kind: "project",
+    title: "Flatland (Planilandia)",
+    start: "2026-11",
+    end: "present",
+    description:
+      "A narrative game based on Edwin A. Abbott’s Flatland. Explore how the world looks in one, two and three dimensions in an adaptation made with Claude, Godot and Blender.",
+    media: [
+      { type: "image", src: "/images/projects/flatland/espaciolandia.webp", alt: "Chapter VIII, the Square discovers three-dimensional space as he leaves the plane." },
+      { type: "youtube", id: "I0H2YCM6NJU", title: "Gameplay trailer" },
+    ],
+    links: [
+      { label: "Play", href: "https://flatworld.sliplane.app/" },
+      { label: "GitHub", href: "https://github.com/MrRobert91/flatworld" },
+      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=I0H2YCM6NJU" },
+      { label: "Case study", href: "/projects/flatland" },
+    ],
+  },
+  {
     id: "rusty-together",
     kind: "project",
     title: "RustyTogether",
