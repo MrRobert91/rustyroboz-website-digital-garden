@@ -341,6 +341,44 @@
     ],
     "sourceHash": "4fe3f184b2b400e22cfe9042d9d128b335855e3e8568c7dbd168e05dd1338790"
   },
+  "projects/flatland": {
+    "title": "Flatland (Planilandia)",
+    "description": "A narrative adventure made with Claude, Godot and Blender that turns Edwin A. Abbott’s novella into a game about how we perceive other dimensions.",
+    "body": "[Flatland](https://www.gutenberg.org/ebooks/97), Edwin A. Abbott’s 1884 novella, stayed with me because of one question. If someone who lives in a flat world can barely imagine what “up” means, what direction might exist beyond the three we know? I made the game because I wanted to be in that character’s place and see what changes when you can suddenly look in another direction.\n\n## Seeing through the Square’s eyes\n\nYou play as the Square. From above, you can find your way around the streets of Flatland, but when you look through his eyes, everything becomes a line. Fog and differences in brightness give you clues about the angles of the figures in front of you. Later, when you meet the King of Lineland, you try to explain what lies off his line. Then the Sphere arrives, and you find yourself on the other side of that conversation.\n\n## What a cross-section is and how we might see a 4D object\n\nA cross-section is the intersection of an object with the space that cuts through it. Imagine a ball passing through a sheet of paper. At first it would touch the paper at a point. As the ball passed through, the part that overlaps the paper would be a growing disc. After the equator passed, the disc would shrink and disappear. In the story, that sequence of slices is the Square’s clue that the Sphere has volume.\n\nWe can make the same leap from our own world. If a spherical object with four spatial dimensions passed through our three-dimensional space, its section would first appear as a point, grow into a ball, then shrink and disappear. Each volume would be a different slice along the fourth spatial direction. That possibility is what I love about the book. A shape that seems to change size in front of you could be part of an object simply moving in a direction you can’t travel.\n\n## How I made the game\n\nI started with a Three.js browser version and then brought the script, chapters and mechanics into Godot. I worked with Claude as a coding assistant during development. In the GDScript version, I used a shader to calculate what the Square can see from inside the plane. I modelled the Spaceland objects in Blender and gave each world the look of a different sheet in a technical drawing notebook, with ink on grid paper for Flatland, tracing paper for Lineland and a cyanotype for Spaceland.\n\nThe repository contains both the [Three.js prototype](https://github.com/MrRobert91/flatworld/tree/main/web) and the [main Godot version](https://github.com/MrRobert91/flatworld/tree/main/godot). The Godot version exports to WebGL 2, and an nginx container serves that export on Sliplane.\n\n[Play in your browser](https://flatworld.sliplane.app/) · [Watch the trailer on YouTube](https://www.youtube.com/watch?v=I0H2YCM6NJU) · [Explore the code on GitHub](https://github.com/MrRobert91/flatworld)",
+    "media": [
+      {
+        "type": "youtube",
+        "id": "I0H2YCM6NJU",
+        "title": "Flatland (Planilandia) | Gameplay trailer"
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/flatland/calle-mayor.webp",
+        "alt": "Chapter II, Flatland’s High Street drawn in ink on grid paper."
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/flatland/tiempo-de-los-colores.webp",
+        "alt": "Chapter IV, a palette for painting the figures in the plane."
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/flatland/linealandia.webp",
+        "alt": "Chapter VI, the inhabitants of Lineland line up on the only axis along which they can move."
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/flatland/el-forastero.webp",
+        "alt": "Chapter VII, an illustration compares a slice of the Sphere with slices of the plane’s inhabitants."
+      },
+      {
+        "type": "image",
+        "src": "/images/projects/flatland/espaciolandia.webp",
+        "alt": "Chapter VIII, the Square discovers three-dimensional space as he leaves the plane."
+      }
+    ],
+    "sourceHash": "6476f8cb36838610848c2cfc68cd48998d52b8d102cef42e3b8a0d1ada04b5dd"
+  },
   "projects/genera-imagenes-de-tu-cara-con-stable-diffusion-y-dreambooth": {
     "title": "Generate Images of Your Face with Stable Diffusion and DreamBooth",
     "description": "How to train a DreamBooth model with your own photos using Google Colab and Stable Diffusion.",
