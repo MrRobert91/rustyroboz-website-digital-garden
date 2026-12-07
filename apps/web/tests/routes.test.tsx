@@ -40,9 +40,9 @@ describe("public routes", () => {
         .map((heading) => heading.textContent),
     ).toEqual([
       "Flatland (Planilandia)",
+      "Por el bien de la trama",
       "RustyTogether",
       "Metamorfosis — El Valle de los Colosos",
-      "Moloch Arena",
     ]);
     expect(within(latestWork as HTMLElement).queryByText(/susbeer vr experience/i)).not.toBeInTheDocument();
     expect(
@@ -60,11 +60,13 @@ describe("public routes", () => {
   it("keeps canonical catalog codes in selected work and the full projects page", async () => {
     const moloch = await getItemBySlug("projects", "moloch-arena");
     expect(moloch.catalogCode).toMatch(/^EXP-\d+$/);
+    const metamorfosis = await getItemBySlug("projects", "metamorfosis");
+    expect(metamorfosis.catalogCode).toMatch(/^EXP-\d+$/);
     const home = render(await HomePage());
-    const homeMoloch = screen.getByRole("heading", { name: /moloch arena/i }).closest("article");
+    const homeMetamorfosis = screen.getByRole("heading", { name: /metamorfosis/i }).closest("article");
     const rustyTogether = await getItemBySlug("projects", "rusty-together");
     const homeRustyTogether = screen.getByRole("heading", { name: "RustyTogether" }).closest("article");
-    expect(within(homeMoloch as HTMLElement).getByText(moloch.catalogCode!)).toBeInTheDocument();
+    expect(within(homeMetamorfosis as HTMLElement).getByText(metamorfosis.catalogCode!)).toBeInTheDocument();
     expect(within(homeRustyTogether as HTMLElement).getByText(rustyTogether.catalogCode!)).toBeInTheDocument();
     expect(within(homeRustyTogether as HTMLElement).getByText(/WORK IN PROGRESS/)).toBeInTheDocument();
     home.unmount();
