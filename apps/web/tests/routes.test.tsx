@@ -106,6 +106,11 @@ describe("public routes", () => {
   it("renders the timeline page with ranged experience and recent projects", () => {
     const view = render(<TimelinePage />);
     expect(screen.getByRole("heading", { name: /^timeline$/i })).toBeInTheDocument();
+    const projectHeadings = screen.getAllByRole("heading", { level: 2 }).map((heading) => heading.textContent);
+    expect(projectHeadings.filter((title) => title === "Flatland (Planilandia)" || title === "Por el bien de la trama")).toEqual([
+      "Flatland (Planilandia)",
+      "Por el bien de la trama",
+    ]);
     expect(screen.getByRole("heading", { name: /lead ai instructor/i })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: /ml engineer \/ data scientist/i })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /factoría f5/i })).toHaveAttribute("href", "https://factoriaf5.org/");
