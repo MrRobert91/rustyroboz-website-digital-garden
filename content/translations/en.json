@@ -64,7 +64,7 @@
   },
   "projects/accessdoc": {
     "title": "AccessDoc",
-    "description": "A web app that converts any PDF into an accessible document compliant with PDF/UA-1 and WCAG 2.1 AA.",
+    "description": "AccessDoc automates the work of turning a PDF into a standards-compliant accessible document, combining structural tagging, AI-assisted alt text, reading-order repair and veraPDF validation.",
     "body": "A web app that converts any PDF into an accessible document compliant with PDF/UA-1 and WCAG 2.1 AA — automatic structure tagging, alt-text generation, logical reading order and validation with veraPDF.",
     "media": [
       {
@@ -73,11 +73,11 @@
         "alt": "AccessDoc"
       }
     ],
-    "sourceHash": "803505a7268234f0793517492514f851795b82575456748c32f9c38cc2d8b82d"
+    "sourceHash": "b8992b7f31015e0474f402cacca25a6a6ce3252b399c314bd3f37ed5ba2361d8"
   },
   "projects/apolo-vs-zeus": {
     "title": "Apolo vs Zeus",
-    "description": "A browser arcade game: play as Apollo dodging Zeus's lightning bolts, scoring a point for every dodge.",
+    "description": "A family-made browser arcade game in which players dodge Zeus's lightning as Apollo, with children's hand-drawn art and AI-prompted visuals shaping its mythological world.",
     "body": "A browser arcade game: play as Apollo dodging Zeus's lightning bolts, scoring a point for every dodge. Playable with keyboard or touch controls.\n\nI made the game in collaboration with two five-year-old children. They chose the characters, coloured the original drawings and dictated prompts aloud directly to ChatGPT to create different background images. Their ideas shaped the visual identity of the game instead of appearing as decoration added at the end.\n\nIt became an entertaining way to introduce them to what generative AI can do while they were already absorbed in a creative activity. They could describe an idea, see how the model interpreted it and decide what to keep or change, turning the development process into a small shared workshop about imagination, iteration and authorship.",
     "media": [
       {
@@ -101,11 +101,11 @@
         "alt": "Original hand-coloured drawing of Apollo playing an electric guitar"
       }
     ],
-    "sourceHash": "a25851cf2ee32e49a23b6fcc987d3b94cd1a07ec0d4479d5d29163740151b037"
+    "sourceHash": "0e54afc5a21341c5047b29f421212c4bda96d2f5d3336de90c2c9273dbd80574"
   },
   "projects/arduino-safe-brake-ligths": {
     "title": "Arduino Safe Brake Ligths",
-    "description": "A few years ago a friend (who does incredible dunks, follow him on [instagram](https://www.instagram.com/borjazerogravity/)!) told me about an idea he had had for quite some time, it was related to increasing the safe...",
+    "description": "An Arduino-based vehicle-safety prototype that detects hard braking and alerts following drivers with an additional rear brake light.",
     "body": "A few years ago a friend (who does incredible dunks, follow him on [instagram](https://www.instagram.com/borjazerogravity/)!) told me about an idea he had had for quite some time, it was related to increasing the safety of cars. He was convinced that he could sell it and earn a good amount of money, after making me promise not to tell anyone, he explained his idea to me, with the intention that maybe using my technological powers I could build a small prototype and have something physical that be able to show. We were informing ourselves about how to patent this type of gadgets, and we ended up disappointed seeing how, in addition to being very expensive, it was a bureaucratic hell. As it has been quite some time since we dropped the plan to patent the idea, and with the permission of my friend, I reveal to you the simple but interesting idea:\n\nAn adaptable brake light for cars that, depending on the intensity of braking, turn on more or less lights. So that the driver behind can get an idea of ​​how much the car in front is braking and thus adapt their speed accordingly.\n\nTo build the prototype we used an Arduino UNO, a pressure sensor, a prototyping board and a few leds, resistors and wires.",
     "media": [
       {
@@ -129,7 +129,7 @@
         "alt": "Arduino Safe Brake Ligths image 3"
       }
     ],
-    "sourceHash": "c16d33209c0bba8a80ef6aa14e755253ab7a313c5dd2a00522e5f1823f060b3f"
+    "sourceHash": "8d5ac8179a776fa0b7c4b7ff2e76ac2aa173dcba366d2fd90f2904dd62b496f9"
   },
   "projects/art-made-with-artificial-intelligence": {
     "title": "Art made with artificial intelligence",
@@ -140,7 +140,7 @@
   },
   "projects/brain-computer-interface-project": {
     "title": "Brain Computer Interface Project",
-    "description": "Between March and June 2022 I participated in the [Saturdays AI](https://saturdays.ai/) deep learning bootcamp, unlike other similar courses this is a non-profit program run entirely by volunteers. And it has been an...",
+    "description": "A Saturdays AI bootcamp project exploring brain-computer interfaces with deep learning, from EEG signals and model training to a collaborative final prototype.",
     "body": "Between March and June 2022 I participated in the [Saturdays AI](https://saturdays.ai/) deep learning bootcamp, unlike other similar courses this is a non-profit program run entirely by volunteers. And it has been an experience that I would recommend to everyone. It consists of six weeks of theory in which various types of algorithms are reviewed (CNNs, autoencoders, NLP, reinforcement learning etc) and doing a weekly practice, but I was mainly interested in the second part of the course, in which for another six weeks we have to do a group project. In Saturdays AI they have a collaboration with [Bitbrain](https://www.bitbrain.com/es), a Spanish neurotechnology company, which left us one of their headsets, a 16-channel brain-computer interface, with which we could read brain waves in the form of an electroencephalogram. With this type of headset, it is possible to perform many tasks, but they require a lot of time to take measurements, and preprocess the data to get rid of noise.\n\n<YouTube id=\"RVfkDpz1krE\" title=\"Brain-Computer Interface project presentation\" />\n\nOur project consisted of moving a drone with eye winks or bites. We chose this type of gesture because although it is not as impressive as detecting a thought, it was simpler and we had little time. The project finally consisted of measure data from several members of the team, dividing the different events (winks and bites) from the rest of the noise, labeling the data, training several machine learning algorithms to use the one that offered the best performance, using the model to classify data in streaming, according to the result of the model send an http request to a python server that then sends a signal to a programmable drone. In the future I would like to be able to improve streaming (it wasn't working well), try different algorithms, record more data and above all try other types of mental states such as thinking about moving an arm, thinking about a color or concentrating. It has been a great opportunity to test a technology that will undoubtedly be revolutionary in the future.\n\nFor more detailed information about the project:\n\n- Medium article: [https://medium.com/saturdays-ai/professor-x-project-262c242311b0](https://medium.com/saturdays-ai/professor-x-project-262c242311b0)\n\n- GitHub repo: [https://github.com/albarc3/ProfessorX-Project](https://github.com/albarc3/ProfessorX-Project)\n\n- Presentation: [https://youtu.be/tdbjLsNJao8?t=4504](https://youtu.be/tdbjLsNJao8?t=4504)",
     "media": [
       {
@@ -189,11 +189,11 @@
         "alt": "Brain Computer Interface Project image 8"
       }
     ],
-    "sourceHash": "04289369f26a4f249dbe2477e87c9085c6225f978c36544c86e75ebde8003278"
+    "sourceHash": "f765a72f9cb12b2c48cfa9ef5beba7a31bfee4388359a7dd6d9646c64d9d9417"
   },
   "projects/cartastrofe": {
     "title": "Cartastrofe",
-    "description": "A card game for couples built in Flutter, revived from a dusty MVP and taken through the full Google Play release pipeline.",
+    "description": "A Flutter card game for couples, revived from an unfinished MVP and prepared for Google Play with the release, legal and beta-launch groundwork of a real product.",
     "body": "A card game for couples built in Flutter, revived from a dusty MVP and taken through the full Google Play release pipeline — signed App Bundle, store listing, privacy policy and a closed-beta waitlist with MailerLite.\n\nThe full story is told in two articles: [From Dusty MVP to Google Play: Bringing Cartastrofe Back](/articles/de-mvp-cogiendo-polvo-a-google-play-la-resurreccion-de-cartastrofe) and [12 Testers, 14 Days, and a Subreddit](/articles/12-testers-14-dias-y-un-subreddit-asi-publique-mi-primera-app-en-google-play). The original versions are also available on [Medium: the revival](https://medium.com/@rustyroboz/de-mvp-cogiendo-polvo-a-google-play-la-resurrecci%C3%B3n-de-cartastrofe-21f1f6760aec) and [Medium: the Google Play launch](https://medium.com/@rustyroboz/12-testers-14-d%C3%ADas-y-un-subreddit-as%C3%AD-publiqu%C3%A9-mi-primera-app-en-google-play-79cece838e02).",
     "media": [
       {
@@ -222,11 +222,11 @@
         "alt": "Cartastrofe in-game tutorial"
       }
     ],
-    "sourceHash": "7e0e075b059068cd7432b967fafd41415ffd6ac73ca06570a91b3cec0ad2f824"
+    "sourceHash": "c2e8bdb4ac4a3043a2be5a8b840044e0c7eef02d68a5a09ff4f9ffe4bb7bd11e"
   },
   "projects/crazy-ride": {
     "title": "Crazy Ride",
-    "description": "Simple driving and speed game, made in Unity 3D for android mobiles. The objective is to reach the end of each level without colliding with the obstacles that you will find on your way. Every time you collide with an...",
+    "description": "A compact Unity 3D driving game for Android, where players race through obstacle-filled levels and restart instantly after a crash or fall.",
     "body": "Simple driving and speed game, made in Unity 3D for android mobiles. The objective is to reach the end of each level without colliding with the obstacles that you will find on your way. Every time you collide with an obstacle or fall off the stage, the level is automatically restarted, and when you reach the last level (only two levels at the moment) there is a final screen that allows you to exit the game or try again. Control is very simple, using only two touch buttons to scroll left or right. There are no brakes here!",
     "media": [
       {
@@ -260,7 +260,7 @@
         "alt": "Crazy Ride image 4"
       }
     ],
-    "sourceHash": "5e3f51707576167170a604baca5764cf6d0b2332d75c0b041c41ec12d0cd22d4"
+    "sourceHash": "ce7a212b4ee37cff4e137682fe3c8c141fb338830550060fc129df0f2e544f6d"
   },
   "projects/cuentee": {
     "title": "Cuentee",
@@ -297,7 +297,7 @@
   },
   "projects/drone-programming-contest": {
     "title": "Drone Programming Contest",
-    "description": "Video from the final competition",
+    "description": "A first-place university drone-programming contest entry, where a team built autonomous chase behaviour for a cat drone pursuing a mouse through obstacles.",
     "body": "Video from the final competition\n\nIn 2017 I participated in the contest Programarobot with a [friend](https://github.com/ManuelSerranoR) and we got the first place. The challenge organized by the URJC's Higher Technical School of Telecommunications Engineering (ETSIT), was to program a drone (cat) to follow another drone (mouse) in a scenario with clouds, grass and distant trees, play cat and mouse. The cat is equipped with position sensors (GPS + IMU) and a camera. The mouse is red and is provided by the organization. In fact, there are several mouses, from the easiest to follow to the more elusive ones.\n\nThe championship, sponsored by GMV Innovating Solutions and Deloitte, among others, is aimed at engineering, robotics or artificial vision students from all over Spain, it is absolutely open. Robotics enthusiasts, students and some professionals from the sector have participated in the two editions held. In this edition, the Gazebo simulator and the JdeRobot software environment have been used.\n\nOriginal link:\n\n[https://www.urjc.es/todas-las-noticias-de-actualidad-cientifica/2621-finaliza-la-segunda-edicion-del-campeonato-de-programacion-de-robots-programarobot](https://www.urjc.es/todas-las-noticias-de-actualidad-cientifica/2621-finaliza-la-segunda-edicion-del-campeonato-de-programacion-de-robots-programarobot)\n\nVideo demo\n\n\nFirst three classified\n\n\nThe prize was a programmable Parrot Mambo mini drone",
     "media": [
       {
@@ -326,11 +326,11 @@
         "alt": "Drone Programming Contest image 2"
       }
     ],
-    "sourceHash": "58891cf88edf74dd970229330968f1bca3d90a0ce06d3a80e3abe75884543a76"
+    "sourceHash": "49b42d8f6b4a0e0fad1629d07689eb076cf196470d1dc6eab7dd6cd95a5d1c5c"
   },
   "projects/face-recognition-and-tracking-with-opencv": {
     "title": "Face recognition and tracking with opencv",
-    "description": "Just a little experiment with face detection and recognition using openCV and the face recognition module.",
+    "description": "A compact OpenCV experiment that detects, recognises and tracks faces from a video stream with the face-recognition module.",
     "body": "Just a little experiment with face detection and recognition using openCV and the face recognition module.",
     "media": [
       {
@@ -339,7 +339,7 @@
         "title": "Face recognition and tracking with OpenCV"
       }
     ],
-    "sourceHash": "4fe3f184b2b400e22cfe9042d9d128b335855e3e8568c7dbd168e05dd1338790"
+    "sourceHash": "c78a9ce81328a198266b0f985a8eda9a59d8bda047370f1baffd5b42c3d0fa7d"
   },
   "projects/flatland": {
     "title": "Flatland (Planilandia)",
@@ -408,7 +408,7 @@
   },
   "projects/low-cost-vr-digital-twin": {
     "title": "Low Cost VR Digital Twin",
-    "description": "For some time I have been experimenting with the idea of ​​making 3D models from real objects and people, and after using Unity to make a small VR game, I found it interesting to explore another concept closely linked...",
+    "description": "An exploration of affordable digital twins using 3D scanning and Unity VR to recreate real places and objects as immersive virtual spaces.",
     "body": "For some time I have been experimenting with the idea of ​​making 3D models from real objects and people, and after using Unity to make a small VR game, I found it interesting to explore another concept closely linked to the metaverse, that of digitaltwin. A Digital Twin is a digital copy of a real physical object or place, these virtual replicas are used to simulate situations or perform tests, with the aim of predicting what the outcome of an event will be, before it is carried out in reality.\n\nTo make this type of digital clones often requires a large amount of material and technical resources, but we are going to do it in a low cost way, using a borrowed iphone, free 3D scanning apps, AI models and 3D models that come from multiple humble bundles.\n\nThe digital twin that we are going to make is the one in a friend's room, the idea is to be able to visualize it in virtual reality, in addition to adding some objects to interact with. To do this we use what we learned during the development of [Thirteen bullets in Hyperspace](/projects/virtual-reality-game) to add the 3D model of the room, and other models of objects to interact with action figures such as Action Man, Small S oldiers, or even 3D models of other friends.\n\n\n\nAfter already having a digital twin created from a 3D scan of the room, we also created a digital twin completely from scratch, using a pack of office assets, so we can also take other objects from the room, such as a donnut, a cup or a rubick's cube, although you can't do a lot with them besides throw them around.\n\nIn total, in addition to the room scanned in 3D, there are three other environments, the office, the park and the assylum. And with a button on the wall you can change from one environment to another.\n\n\nIt's just a small prototype, the idea was to play with interactive experiences in virtual reality using elements of our everyday reality.\n\nYou can download it for free at: [https://rustyroboz.itch.io/low-cost-vr-digital-twin](https://rustyroboz.itch.io/low-cost-vr-digital-twin)\n\nLinks of interest:\n\nValem (VR Tutorials)\n\n[https://www.youtube.com/channel/UC-BligqNSwG0krJDfaPhytw](https://www.youtube.com/channel/UC-BligqNSwG0krJDfaPhytw)\n\nJustin P Barnett (VR Tutorials)\n\n[https://www.youtube.com/@JustinPBarnett](https://www.youtube.com/@JustinPBarnett)\n\nSynty asset pack\n\n[https://syntystore.com/products/polygon-office-pack?_pos=1&_sid=e8c1681ea&_ss=r](https://syntystore.com/products/polygon-office-pack?_pos=1&_sid=e8c1681ea&_ss=r)\n\nPifuhd (Generate 3D models of people from an image)\n\n[https://github.com/facebookresearch/pifuhd](https://github.com/facebookresearch/pifuhd)\n\nKiri Engine (3D Scanning App for Android):\n\n[https://www.kiriengine.com/](https://www.kiriengine.com/)",
     "media": [
       {
@@ -437,7 +437,7 @@
         "alt": "Low Cost VR Digital Twin image 4"
       }
     ],
-    "sourceHash": "794d646da287d6c0c603efb5f7b77e8aa0096dc80e5ed031e5fc95ef2726d0c8"
+    "sourceHash": "e403286ac671ff2cd7b56f9522853c1006614dc2ee7cdfdd80f07afb7382cde2"
   },
   "projects/metamorfosis": {
     "title": "Metamorfosis — El Valle de los Colosos",
@@ -474,7 +474,7 @@
   },
   "projects/metroidvania-game-using-ai-generated-art": {
     "title": "Metroidvania game using AI ART",
-    "description": "Ever since image-generative AIs started coming out, I’ve thought they have enormous potential for use in creating game assets, especially for people who, like me, have rusty artistic skills and are not used to using p...",
+    "description": "A Unity game-jam Metroidvania that turns AI-generated characters and backgrounds into playable assets through custom animation and game design.",
     "body": "Ever since image-generative AIs started coming out, I’ve thought they have enormous potential for use in creating game assets, especially for people who, like me, have rusty artistic skills and are not used to using photoshop or other image editing programs.\n\nInspired by a [video of a horizontall-scrolling spaceship game](https://www.youtube.com/watch?v=BsFxKXcSCFY) that I saw a while ago, I found it interesting to make a small game in which all the images were generated with artificial intelligence. Metroidvania Month Jam 19 seemed like a good place to try, so together with [@hidalguel](https://twitter.com/hidalguel) we got down to work. The fact that it was a jam with a deadline date was going to be very helpful in getting the project done in a reasonable amount of time.\n\nAs the game is a metroidvania one, we are going to have a 2D game, in which you go around a map jumping on platforms, defeating enemies and getting new abilities. We used the Unity engine, with which we had some experience from previous experiments.\n\nTo make our work easier, we use a [free template from the Unity asset store](https://assetstore.unity.com/packages/2d/characters/metroidvania-controller-166731), which contains the main mechanics that we will need for our metroidvania, that is, a character that can jump, attack and shoot among other things. Although we ended up modifying it to suit our needs, it’s a great starting point.\n\n![Metroidvania controller template running in Unity](/images/projects/metroidvania-game-using-ai-generated-art/image-01.png)\n\n![Early robot sprite-sheet experiment generated with AI](/images/projects/metroidvania-game-using-ai-generated-art/image-02.png)\n\nOnce we have the basic mechanics, the first thing we have to do is a main character, in our case a little robot.\n\nAt firts we tried to generate the sprites of the character’s running animation with Stable Diffusion, but after much trial and error we couldn’t get the generated sprites to correspond to a specific animation, they look like a sprite sheet, but the sprites tend to have all the same posture, and not an animation cycle at all.\n\nSince the creation of sprites has not gone too well, we decided to make an animation based on bones.\n\nFor this we use Midjorney to create the character, and we remove the background with an [AI application that automatically removes the background](https://www.remove.bg/) to make an animation using bones, we use krita to cut the different extremities and create a layer for each bone/extremity that we want to move separately and export it as a psd file (if you are using Krita, change the extension from.psd to.psb so that unity can read it correctly, as it is the format that Unity recognizes). Once in unity we use the Sprite editor to create the bones of our character, and create the different animations with them. I have followed [this tutorial](https://www.youtube.com/watch?v=Qd8TXelVnJ4) to do it.\n\n![Robot character rigged with bones in Unity's Sprite Editor](/images/projects/metroidvania-game-using-ai-generated-art/image-03.png)\n\nOnce we have the main character with animations of the different actions (run, jump, attack, etc.), it’s time to create the backgrounds.\n\nFor the backgrounds we continue to use Midjourney, which is the image-generating AI that has given me the best results so far.\n\nFor the backgrounds I have tried to keep the part of the style of the prompt similar in most of the generated images, and keep the ones that fit best for a 2d video game, for generate landscape images we use the — ar 3:2 flag of midjourney.\n\nThe workflow that I have followed is to generate images with midjourney, once we find a background that we like, we make 4 variations of that image directly with the midjourney button. We chose two or three of them and used Dalle2’s Inpainting tool to merge the two images as well as to remove unwanted parts, such as the presence of humans or other characters or objects. Finally we Upscale the images so that they have more definition. We do this with this website ([https://imgupscaler.com/](https://imgupscaler.com/)), which is the one that accepts base images with the highest resolution, and increases them by up to 400%, and lets you upscale 5 free images a week.\n\n![Midjourney background variations used for the game](/images/projects/metroidvania-game-using-ai-generated-art/image-04.png)\n\n![DALL-E 2 inpainting workflow for merging and cleaning backgrounds](/images/projects/metroidvania-game-using-ai-generated-art/image-05.png)\n\nAlthough the results are not entirely professional and some integration work is still needed so that they do not look like a collage of different origins, especially in the areas where several different backgrounds come together. Perhaps with a better handling of Krita/photoshop the different backgrounds could be better integrated.\n\nFor the story, we tried using chatGPT, but the results weren’t entirely convincing, and we finally ran out of time to add a full story.\n\nThe theme of the story, as well as the name of the game, comes from an [interview with Liv Boeree on Lex Fridman’s podcast](https://www.youtube.com/watch?v=eF-E40pxxbI) in which Liv explains what Moloch means in game theory. I found it to be a very interesting concept that shows up in many systems, and it can also be applied to reinforcement learning systems, where agents end up reward-farming as a way of optimizing a reward function. Agents whose goal is to maximize a badly designed reward function at any cost are a good example of how [maximizing AIs](https://en.wikipedia.org/wiki/Instrumental_convergence) could emerge in ways we would not be able to stop.\n\nIt is a concept that I found very interesting because I believe that it underlies a multitude of complex systems. I recommend watching the podcast for a full explanation.\n\nAs an easter egg to recognize the source of inspiration for the story, at the end you talk to Liv, whose image is also generated with Midjourney.\n\n![Liv Boeree character generated with Midjourney](/images/projects/metroidvania-game-using-ai-generated-art/image-06.png)\n\nAnd that’s all, in the end there is a small prototype that still needs to be polished, you can try the game for free [here](https://rustyroboz.itch.io/who-is-moloch).",
     "media": [
       {
@@ -483,11 +483,11 @@
         "title": "Who is Moloch"
       }
     ],
-    "sourceHash": "5265766ff21ddc52f54bfc8d3f27278e808e995bff8c9085d0fd6d79ed47c8f9"
+    "sourceHash": "80fb217b594905e39eba40e5d569c03b10585ed86c03924818cdd212d18a7d02"
   },
   "projects/mira-link": {
     "title": "Mira Link",
-    "description": "An accessibility web app that lets people with severe mobility impairments fill in Google Forms and Microsoft Forms using only eye-gaze control.",
+    "description": "Mira Link makes public Google and Microsoft Forms accessible via eye gaze, pairing webcam tracking, dwell interactions and speech feedback in a React and FastAPI app.",
     "body": "An accessibility web app that lets people with severe mobility impairments fill in Google Forms and Microsoft Forms using only eye-gaze control.\n\nIt uses webcam eye tracking with MediaPipe, guided calibration, dwell-based Yes/No selection and text-to-speech. The frontend is React + Vite and the backend is FastAPI + SQLite + Piper.",
     "media": [
       {
@@ -511,7 +511,7 @@
         "alt": "Mira Link presents large False and True dwell zones with a central resting area"
       }
     ],
-    "sourceHash": "f0ec232e0dbacf926d86f78f58becd350f8ee77e77fd3ce58e0da3e047fe0f47"
+    "sourceHash": "daeffe982695928e23fb33a54bd1b2d669496f3530da27306c0684580742a284"
   },
   "projects/moloch-arena": {
     "title": "Moloch Arena",
@@ -548,7 +548,7 @@
   },
   "projects/nasa-hackathon": {
     "title": "NASA Hackathon",
-    "description": "The proposed challenges consisted of solving all kinds of space-related problems, using real NASA data, such as preventing a future Carringtong event, creating a map of moonquakes, creating a game to learn about the J...",
+    "description": "A NASA Space Apps Hackathon project for “The Art in Our Worlds”, translating NASA planetary data into an interactive artistic experience.",
     "body": "The proposed challenges consisted of solving all kinds of space-related problems, using real NASA data, such as preventing a future Carringtong event, creating a map of moonquakes, creating a game to learn about the James Webb telescope, and up to 23 different challenges.\n\nWe participated in the challenge \"The art in our worlds\", which consisted of presenting images of space in a creative and artistic way using Machine Learning and Artificial Intelligence techniques. We had the intention to use generative models of images, but we were not sure what to do with them.\n\nDuring the day of the presentation we met Lola Cadierno, who worked for NASA and when we told her about the challenge we wanted to do, she told us that she knew an artist who specialized in making art of the cosmos, often using NASA photographs as inspiration. At that point she pulled out her phone and called her, we talked to her and vaguely told her about the idea we had. Use her pictures for an artificial intelligence model to learn from them and be able to create more images of space in her unique style. JuliaArt loved the idea and sent us a lot of material to work with.\n\nThe next day we spent in \"The ship\", very appropriate the name of the coworking space. We spent the whole day, there was very little time and we had a lot of work, in an ideal world we wanted to make a complete application in which through a text input you could create images of the space, in the style of JuliaArt, we had to make a frontend, a server, finish the model, make a presentation, a video...\n\n![JuliaArt explaining one of her cosmic paintings in her studio](/images/projects/nasa-hackathon/image-01.jpg)\n\n![An original JuliaArt painting displayed in the studio](/images/projects/nasa-hackathon/image-02.jpg)\n\n\nFor the model we used S table D iffussion, a image generation model, similar to dalle-2, Imagen or midjourney, but with the great advantage of being open source, so we can modify it and do finetuning with our own data, for this we use [Dreambooth](https://dreambooth.github.io/), a new method from Google to perform finetuning to diffusion models\n\nAt night we got the model to generate images in the style of juliaArt, a React front end with the NASA logo, a small server, the slides and the video half done.\n\nThe next day, we had to present the project at 16:00 so we didn't have much time to finish it, although we managed to get a slightly improved model using a larger amount of images. We had to focus on the presentation, and on finishing the deliverables.\n\nWhat matters is not so much that everything is finished and perfect, but to have a prototype that can validate an idea and communicate it as well as possible.\n\nReal artwork by JuliaArt:\n\n![NGC 1977 Corredor, original artwork by JuliaArt](/images/projects/nasa-hackathon/image-03.jpg)\n\nNGC 1977 Corredor (from JuliaArt)\n\n![NGC 7380 MAGO, original artwork by JuliaArt](/images/projects/nasa-hackathon/image-04.jpg)\n\nNGC 7380 MAGO (from JuliaArt)\n\n![NGC 6357 Guerra y Paz, original artwork by JuliaArt](/images/projects/nasa-hackathon/image-05.jpg)\n\nNGC 6357 Guerra y Paz (from JuliaArt)\n\n![NGC 2174 Cabeza de mono, original artwork by JuliaArt](/images/projects/nasa-hackathon/image-06.jpg)\n\nNGC 2174 Cabeza de mono (from JuliaArt)\n\nAI generated Images in the style of JuliaArt:\n\n![AI-generated Milky Way in the style of JuliaArt](/images/projects/nasa-hackathon/image-07.jpg)\n\nmilky way in the style of sks juliaart\n\n![AI-generated deep-space scene in the style of JuliaArt](/images/projects/nasa-hackathon/image-08.jpg)\n\ndeep space in the style of sks juliaart\n\n![AI-generated cosmos in the style of JuliaArt](/images/projects/nasa-hackathon/image-09.jpg)\n\ncosmos in the style of sks juliaart\n\n![AI-generated constellation in the style of JuliaArt](/images/projects/nasa-hackathon/image-10.jpg)\n\na constelation in the style of sks juliaart\n\n![AI-generated forest in the style of JuliaArt](/images/projects/nasa-hackathon/image-11.jpg)\n\nForest in the style of sks juliaart\n\n![AI-generated dog in the style of JuliaArt](/images/projects/nasa-hackathon/image-12.jpg)\n\ndog in the style of sks juliaart\n\n![AI-generated city skyline in the style of JuliaArt](/images/projects/nasa-hackathon/image-13.jpg)\n\nCity skyline in the style of sks juliaart\n\n![AI-generated surface of Mars in the style of JuliaArt](/images/projects/nasa-hackathon/image-14.jpg)\n\nSurface of mars in the style of sks juliaart\n\nIn the end we didn't make it to the final, there were a lot of very good projects, but we are very happy with what we got. I hope you also liked it and are curious to create your own custumized models!\n\nMore info about the project:\n\nGithub Repo: [https://github.com/MrRobert91/NASASpaceApp_Challenge_2022](https://github.com/MrRobert91/NASASpaceApp_Challenge_2022)\n\nSlides: [https://github.com/MrRobert91/NASASpaceApp_Challenge_2022/blob/develop/space_artai_documents/Space%20Artai.pdf](https://github.com/MrRobert91/NASASpaceApp_Challenge_2022/blob/develop/space_artai_documents/Space%20Artai.pdf)\n\nTeam Menbers:\n\n[Rebeca Olcina](https://www.linkedin.com/in/rebeca-olcina-5290a8168)\n\n[David Leirado](https://es.linkedin.com/in/david-leirado)\n\n[Miguel Hidalgo](https://www.linkedin.com/in/miguel-hidalgo-p%C3%A9rez-835514b0/)\n\n[David Robert](https://www.linkedin.com/in/david-robert/)\n\n[Juliaart](https://twitter.com/Juliamorenoarti)",
     "media": [
       {
@@ -557,14 +557,14 @@
         "title": "Space Art AI"
       }
     ],
-    "sourceHash": "d2a1179ac36d020a9e5f3ff6ff1aabaa91acdb60333cea5116f01eac43682ecd"
+    "sourceHash": "17e59766c7a34e61ac1aa2727ba1c04bf2c349d36384da5efc6ed0476d51c71e"
   },
   "projects/nft-collection-ai-art-quantum": {
     "title": "NFT Collection: AI Art + Quantum",
-    "description": "- [Art made with artificial intelligence](/projects/art-made-with-artificial-intelligence)",
+    "description": "A small NFT collection that brings together AI-generated artwork, quantum random pricing and earlier Rusty Roboz experiments.",
     "body": "- [Art made with artificial intelligence](/projects/art-made-with-artificial-intelligence)\n\n- [Quantum Random Number Generator](/projects/quantum-random-number-generator)\n\n- [Crazy Ride](/projects/crazy-ride)\n\n- [Toxic Adventure](/projects/toxic-adventure)\n\n- [RPI Console](/projects/rpi-console)\n\n- [Drone Programming Contest](/projects/drone-programming-contest)\n\n- [Recognition of traffic signal images with deep learning](/projects/recognition-of-traffic-signal-images-with-deep-learning)\n\n- [Face recognition and tracking with opencv](/projects/face-recognition-and-tracking-with-opencv)\n\n- [Arduino Safe Brake Ligths](/projects/arduino-safe-brake-ligths)\n\n- [Contact](/contact)\n\n[After selecting 42 Rusty Robozs generated with VQGAN + Clip](/projects/art-made-with-artificial-intelligence), the next step was to create a collection of NFTs.\n\nIt seemed interesting to me to experiment a little with the creation of NFTs, I think that Blockchain technology has many possibilities and a promising future, but the speculative nature that NFTs have at the moment is undeniable, with a large number of collections that come out with 10000 nfts they all look the same. My idea was to do an experiment and test the technology, not to become a crypo millionaire by selling thousands of NFTs, so I decided to make a selection of 42 Rusty Robo zs, so that there would be variety but also that they would be well differentiated between them and well, also because it is The Answer to the Ultimate Question of Life, the Universe, and Everything!\n\n![NFT Collection: AI Art + Quantum image 1](/images/projects/nft-collection-ai-art-quantum/image-01.png)\n\nSome of the Rusty Robozs\n\nPutting Artificial Intelligence and Blockchain together seemed pretty cool, but something was missing. Lately I have been interested in quantum computing, so we have to add something quantum and we also add that buzzword to the mix, if it were a startup it would surely raise several million, although what can be done currently with a quantum computer is quite limited, especially to those of IBM that we mere mortals who have very few qubits have access to, it occurred to me to make a quantum random number generator to decide the price of each NFT. The idea was that for each NFT a number between 0.01 ETH and 0.42 ETH will be generated.\n\nQuantum number generator execution\n\nHere is a video of the streaming in which I run the algorithm and you can see what price each NFT gets, it is not very interesting to see, and it takes a long time to execute, but it serves to record the values ​​that came out in the execution. In reality, the fact that it is quantum does not contribute much, random numbers could be generated with a normal computer, although the randomness of a quantum computer occurs at a fundamental level of matter. And if you are a fan of the multiple worlds interpretation of quantum mechanics, every time we generate a price, 32 possible realities are created, since the computers we use have 5 qubits that we measure separately by collapsing their wave function. Which gives us 2^5=32 different possibilities, for each NFT.\n\nIt only remained to upload them to an NFT marketplace, I have chosen OpenSea because it is the best known and because it allows lazy minting, that is, network commissions are not paid until someone buys the NFT. This allows me not to go bankrupt if none are finally sold, as is very likely to happen if we take into account the statistics. First of all you have to use a cryptowallet like metamask to add funds to pay a fee that will allow us to upload NFTs, in addition to that being the address to which they will send us the payment if we sell any.\n\n![NFT Collection: AI Art + Quantum image 2](/images/projects/nft-collection-ai-art-quantum/image-02.png)\n\nOnce that fee is paid, we can create a collection in OpenSea to which we can upload the gifs that we have generated from each Rusty Roboz, we can associate different characteristics to each one, we are only going to assign them a name, a description and a price, although other characteristics can be added that will influence its rarity. Every time we want to put one up for sale we will have to sign an smart contract using Metamask, this contract is generated automatically by OpenSea, and we can modify some variable, such as the percentage that we want to keep each time the NFT is exchanged between other people as a royalty. Once the 42 Rusty Robozs are on sale, we already have our [NFT collection finished!](https://opensea.io/collection/rusty-robozs)\n\nFinally, it seemed to me that I should have a website, even if it was simple. And I chose to do it on google sites because it is extremely easy. Here it is if you want to visit it. [www.rustyrobozs.com](http://www.google.com/url?q=http%3A%2F%2Fwww.rustyrobozs.com&sa=D&sntz=1&usg=AOvVaw2trBs2KoDQcWadZ9oKplWk)\n\nAnd that's all folks, this is how we created a project bringing together Artificial Intelligence, blockchain, and quantum computing. The definitive Buzzword project.",
     "media": [],
-    "sourceHash": "510a1db838efe78c5dce21671e5d171bb0cebd1a6d458342555a69c96452e88e"
+    "sourceHash": "4e5fe310366d16b24dbf3fe2ba45d755a401ed5f8a93236cb6918b7edcef6bc0"
   },
   "projects/qiskit-certification-prep": {
     "title": "Qiskit Certification Prep: an interactive quantum study lab",
@@ -575,7 +575,7 @@
   },
   "projects/quantum-random-number-generator": {
     "title": "Quantum Random Number Generator",
-    "description": "The goal is to generate random prices for [Rusty Roboz's collection of NFTs](/projects/nft-collection-ai-art-quantum). The idea is simple, we initialize a series of qubits, in this case 5 which is a common number of q...",
+    "description": "A Qiskit experiment that uses qubit superposition and measurement to generate random prices for the Rusty Roboz NFT collection.",
     "body": "The goal is to generate random prices for [Rusty Roboz's collection of NFTs](/projects/nft-collection-ai-art-quantum). The idea is simple, we initialize a series of qubits, in this case 5 which is a common number of qubits in IBM computers, and we apply a Hadamard gate to each one, to put them in a state of superposition in which the possibilities of each cubit being 0 or 1 is 50% each. Once we perform the measurement and collapse the wave function of the qubits, they go from being in a superposition state to being a 0 or a 1. So we finally have a chain of 5 bits, in which each one of those bits have been produced by a quantum event, so it is one of the most random ways of generating numbers that we know of.\n\nBy having only 5 qubits, we only have a 5-bit chain, which allows us to obtain a number between 0 and 32, since 2^5 = 32. Therefore, the random numbers that we generate will be limited to 32 different values, we could say that they are random but quantized since they cannot take all the values ​​of a continuum, only 32 fixed values.\n\nThis is the quantum circuit in qiskit\n\nWe transform the 5-bit string to a decimal number and then we normalize it to obtain a random number that is between 2 numbers that we want, in this case the minimum and maximum prices in ETH at which we want to put our NFTs. In our case we want the price to be between 0.01 and 0.42 ETH (you know, the ultimate answer to the ultimate question of what is life, the universe and everything else). For this we use the following function.\n\nNormalize values between 0.001 and 0.42\n\nIn this way we obtain a random price between 0.01 and 0.42 ETH for one of our NFTs. Now we want to do it for everyone, we can do it with a loop that executes the algorithm 42 times (which is the number of NFTs we have), like the one shown.\n\nLoop for running the algorithm for each NFT\n\nThe problem with this method is that if we want to use a real quantum computer instead of a quantum simulator, it will take a long time to do the 42 iterations, each iteration will launch a job to the IBM quantum computer that will have to wait in a queue until all the jobs that have been launched before yours are executed, and this can take quite a long time, to the point that the kernel of your colab notebook could restart and you would have to start over.\n\nA simple solution to this would be to do it in a single Job, adjusting the number of shots to 42. So that only one job is sent to the IBM computer and the algorithm is executed 42 times, however, due to the way qiskit returns the results we could not know to which execution number each value corresponds since it returns the results in a dictionary, which as keys has each of the random values that have been given as a result, and each of these as a value has the number of times that given that string of bits.\n\nSo even though we know that 42 random values have been generated, we cannot map each one to a particular NFT. But still, the numbers have been generated randomly with a quantum computer, and we can use classical randomness to map each of the values obtained to a specific NFT.\n\nIn the end, we use the first method described, so that a single price is generated for each NFT, although it takes much longer. I made a live streaming on youtube to save the results of the execution of the algorithm, you can see it below.",
     "media": [
       {
@@ -589,11 +589,11 @@
         "alt": "Quantum Random Number Generator image 1"
       }
     ],
-    "sourceHash": "2114d7199ae6b667f98cc8f9bba1c2d38005620ef37a9ca1a02a924bbaa86aad"
+    "sourceHash": "88bdd094c8aa2eb5011a05111a27c1dcf19676684de375a55c724f6efe08dda1"
   },
   "projects/recognition-of-traffic-signal-images-with-deep-learning": {
     "title": "Recognition of traffic signal images with deep learning",
-    "description": "At the end of my degree at the university I went to a series of seminars that dealt with the topic of Deep Learning, and I found it fascinating how an algorithm could learn just by passing it a sufficient number of ex...",
+    "description": "A final-degree deep-learning project that trains a CNN to recognise traffic signs, developed after an early encounter with neural networks at university.",
     "body": "At the end of my degree at the university I went to a series of seminars that dealt with the topic of Deep Learning, and I found it fascinating how an algorithm could learn just by passing it a sufficient number of examples. So I decided that I wanted to learn more and do my TFG on that topic.\n\nThe main objective of the final degree project is to build a traffic sign image recognizer that is capable of working with the highest precision that we can achieve, testing different Machine Learning and Deep Learning techniques.\n\nTo do this, we had to develop a complete machine learning project, which includes data preprocessing, learning to use specific tools and implementing different machine learning and deep learning techniques and algorithms in code, both classic and modern, as well as designed experiments to compare them effectively, with the aim of finding the method that most accurately classifies the images.\n\nWe have tested different algorithms and approaches to the problem of image classification, two of them, the random forest and the neural network without convolutions, are classic approaches within machine learning, while the others fall within the set of modern techniques that we call deep learning. Among the latter, we differentiate between approaches that make use of pre-trained networks (VGG16/19, Xception, Resnet) and those that have been designed and trained from scratch for this specific problem using the Keras framework with Tensorflow as backend.\n\n\n\n\nFinally, it is these latest neural networks designed from scratch that have the best performance, among all the algorithms tested.\n\nLinks:\n\nTFG in PDF: [https://github.com/MrRobert91/traffic_sign_machine_learning/blob/master/tfg_david_robert.pdf](https://github.com/MrRobert91/traffic_sign_machine_learning/blob/master/tfg_david_robert.pdf)\n\n[GitHub repo](https://github.com/MrRobert91/traffic_sign_machine_learning): [https://github.com/MrRobert91/traffic_sign_machine_learning](https://github.com/MrRobert91/traffic_sign_machine_learning)",
     "media": [
       {
@@ -617,18 +617,18 @@
         "alt": "Recognition of traffic signal images with deep learning image 3"
       }
     ],
-    "sourceHash": "dfedd34d5163a2c0f87d95fdb973d2b0910aa6d48891bd6f1168e0045dfc20ce"
+    "sourceHash": "1025e04f620ca984c9e578f8fc2ecca1e14582d86c03bc912beaa9ca0701bf1f"
   },
   "projects/rpi-console": {
     "title": "RPI Console",
-    "description": "## raspberry pi 3 Model B REtro Console",
+    "description": "A Raspberry Pi 3 Model B retro-gaming console built as a compact hardware and emulation project.",
     "body": "![RPI Console image 1](/images/projects/rpi-console/image-01.jpg)\n\n## raspberry pi 3 Model B REtro Console\n\nPortable retro console with a 3.5-inch screen, powered by a Raspberry Pi 3 Model B and using the emulation software [Retropie](https://retropie.org.uk/). It does not have its own speakers, but you can connect normal headphones, and it uses two Super Nintendo USB controllers from [Amazon](https://www.amazon.es/gp/product/B073Z9MKKH/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). It also has a 5000mAh portable battery, also from [Amazon](https://www.amazon.es/gp/product/B0825363Z4/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), attached. Virtually all NES, SNES, Sega Master System, Sega Mega Drive, Sega Game Gear, Game Boy, Game Boy Color, Game Boy Advance, and many other older or lesser-known systems work, and even some PS1 and N64 games run well, such as Mario Kart or Star Wars Episode I: Racer. It is especially nice because you can remove the HDMI connector from the Raspberry Pi, connect it to any television or monitor with HDMI, and play on the big screen. It is ideal to carry in a backpack and play anywhere with a screen, or even without one, and it is a great way to catch up on classics you missed at the time. I ended up finishing Castlevania: Aria of Sorrow and Dragon Ball Advance Adventure for GBA.\n\n![RPI Console image 2](/images/projects/rpi-console/image-02.jpg)\n\nBatteries included\n\n![RPI Console image 3](/images/projects/rpi-console/image-03.jpg)\n\nDragon Ball Advance Adventure\n\n![RPI Console image 4](/images/projects/rpi-console/image-04.jpg)\n\nStar Wars Episode I: Racer",
     "media": [],
-    "sourceHash": "94e997fd1e8433024b159dcdd7df04318b7d5c9a0c780641e9853ab700cb8f8e"
+    "sourceHash": "d04befba9aa8246f1644f6fbf38f51a86b302dafe9394f50586062b2702587ba"
   },
   "projects/sharedbrain": {
     "title": "SharedBrain",
-    "description": "A personal context layer for AI agents that turns scattered notes (Obsidian vaults, project repos) into actionable context.",
+    "description": "A read-only personal context layer that lets AI agents retrieve useful knowledge from notes and codebases without mixing generated data into the source.",
     "body": "A personal context layer for AI agents that turns scattered notes (Obsidian vaults, project repos) into actionable context. It stays read-only over your notes, with any AI output isolated in an `_ai/` folder.\n\nThe system exposes an MCP server for agent queries, CLI pipelines for indexing and retrieval, and a React dashboard. The backend is built with FastAPI, FastMCP and pydantic-ai.",
     "media": [
       {
@@ -667,11 +667,11 @@
         "alt": "SharedBrain 7"
       }
     ],
-    "sourceHash": "23bf22629579902b13c36ff65c85f477f95a137563154d37933a3c90e8919aed"
+    "sourceHash": "d3e1e02aeafa6ca13772ba90c3cca380146f344867c87e8dc33394c01728c616"
   },
   "projects/socratic-gemma": {
     "title": "Socratic Gemma — Gemma 4 Good Hackathon",
-    "description": "A Socratic tutoring assistant built on Google's Gemma models, entered in the Kaggle “Gemma 4 Good” hackathon.",
+    "description": "A Gemma-powered hackathon prototype that teaches through guided questions, helping learners reason toward an answer instead of simply receiving it.",
     "body": "A Socratic tutoring assistant built on Google's Gemma models, entered in the Kaggle “Gemma 4 Good” hackathon. Instead of handing students the answer, it guides them toward it through questions.",
     "media": [
       {
@@ -680,11 +680,11 @@
         "title": "Socratic Gemma"
       }
     ],
-    "sourceHash": "66f546df539a64c75913e4fa47544c9180d39f4d75093897932d8955bfa94f2c"
+    "sourceHash": "0cf848fcd2ee8aefc1972fd749420cd4e5ea765aa09c3c6f5957ab4bcbe09bd1"
   },
   "projects/susbeer-vr-experience": {
     "title": "Susbeer VR Experience",
-    "description": "For my girlfriend's birthday, I created a virtual reality experience using the Unity game engine and the Meta Quest 2 headset. I also used some assets and models sourced from the internet. Due to time constraints, it’...",
+    "description": "A personal Unity VR birthday experience for Meta Quest 2 that combines 3D-scanned places, playful hidden scenes and AI-generated music.",
     "body": "For my girlfriend's birthday, I created a virtual reality experience using the Unity game engine and the Meta Quest 2 headset. I also used some assets and models sourced from the internet. Due to time constraints, it’s a basic prototype where the rough finish is part of its charm.\n\nIn the experience, personalized songs generated with AI using Suno AI play in the background. You can explore different spaces, such as a forest or a maze filled with paintings and characters you need to escape from. The maze also contains some secrets to discover, including real-world locations scanned in 3D, like a Riad in Marrakesh or various rooms of a house. For the 3D scanning, I used Kiri Engine. There are also challenges, like crossing a narrow walkway without falling while carrying a key.\n\nThe experience is a personal gift, and its charm lies in the personalized songs and various inside jokes, which is why it’s not available for download. Below are some images.",
     "media": [
       {
@@ -803,7 +803,7 @@
         "alt": "Dumbledore introduction inside the VR experience"
       }
     ],
-    "sourceHash": "95f23e76843f35cafa797f165fd2a77f65147099a85df14657937a4be716dea8"
+    "sourceHash": "e986da98f438e66cb41d24b7a361f10f5947eafe110261dbe619756314d4c0ea"
   },
   "projects/technical-interview-chatbot": {
     "title": "Technical Interview Chatbot",
@@ -858,7 +858,7 @@
   },
   "projects/there-are-more-things": {
     "title": "There are more things",
-    "description": "Short walking simulator game made for the Scream jam 2021 It was made over the course of 10 days, in Unity and it works on Windows, Linux and Android.",
+    "description": "A ten-day Unity walking simulator for Scream Jam 2021, inspired by Borges and set in a hand-painted watercolor house hiding an unsettling mystery.",
     "body": "Short walking simulator game made for the Scream jam 2021 It was made over the course of 10 days, in Unity and it works on Windows, Linux and Android.\n\nIt has hand-painted watercolor art. Inspired by Jorge Luis Borges short story of the same name, “There are more things” welcomes you to the house that used to be your aunt’s. She is dead now and the new inhabitant is nowhere to be seen, but you hear rumors it is now the house of an evil witch.\n\nBut you don’t really believe that, do you? Somehow this whole story is keeping you awake at night, so you finally decide to go inside the house. Maybe they’ve left the door open…\n\nIt was my first game for a Jam and due to time constraints the platforming parts are a bit crappy, but it's been a really cool experience!\n\nAll the art was made by:\n\n[https://www.instagram.com/onlythedays/](https://www.instagram.com/onlythedays/)\n\nLink to the itch.io game page:\n\n[https://rustyroboz.itch.io/there-are-more-things](https://rustyroboz.itch.io/there-are-more-things)",
     "media": [
       {
@@ -902,11 +902,11 @@
         "alt": "There are more things image 7"
       }
     ],
-    "sourceHash": "d1e85459b9ecb7ce4805379bde2d7586cb61f884a0bcf93be80978711278d181"
+    "sourceHash": "b93c791e01db260d71aa26cd9a6d835938b848789056fdb3651b84dd2c13f8db"
   },
   "projects/thor-runner": {
     "title": "Thor Runner",
-    "description": "An endless-runner / action platformer where you play Thor, battling enemies and obstacles from Norse mythology.",
+    "description": "A browser runner co-created with two young children, combining Norse mythology, their drawings and feedback into a playable action platformer.",
     "body": "An endless-runner / action platformer where you play Thor, battling enemies and obstacles from Norse mythology. Playable in the browser.\n\nI made Thor Runner together with two five-year-old children who took part throughout the process. They helped invent mechanics, selected and drew characters, proposed ideas for the music and reacted to each playable version. The original sketches in the gallery are therefore part of the design history of the game, not simply concept art produced after it was finished.\n\nMy main role was to keep their requests within what the game and my ChatGPT plan could reasonably support, protecting enough of the token budget to reach a complete build instead of spending it all on the first wave of ideas. That constraint became a useful creative rule: we negotiated priorities, simplified ambitious suggestions and kept a visible path from drawing to playable feature.\n\nI enjoy making these technological and creative projects with children because there is no pressure about how the result should turn out. The point is to explore and make something together while showing them, through their own decisions, what AI can and cannot contribute to a creative process.",
     "media": [
       {
@@ -985,11 +985,11 @@
         "alt": "Original Apollo character sketch created during the project"
       }
     ],
-    "sourceHash": "80b8615b4a1ec04b89633ab6ca593412843824ffb3775e6b05978a3613deac82"
+    "sourceHash": "3dec9eb79824fc46e3ef83823d1f6f5abb8021a0bfe4771036543744876163e8"
   },
   "projects/topokarts": {
     "title": "TopoKarts",
-    "description": "A 3D arcade racer in the browser where geometric creatures race on topological surfaces — Möbius strips, tori and hyperbolic planes.",
+    "description": "A procedural browser racing game where geometric creatures speed across Möbius strips, tori and hyperbolic planes, with graphics and audio made in Three.js.",
     "body": "A 3D arcade racer in the browser where geometric creatures race on topological surfaces — Möbius strips, tori and hyperbolic planes.\n\nEverything is 100% procedural: geometry, textures and audio, all built with Three.js. The trailer was made with Fable 5.",
     "media": [
       {
@@ -998,11 +998,11 @@
         "title": "TopoKarts trailer"
       }
     ],
-    "sourceHash": "c6ce4591d8b03bf75aaa6c4dd32e431c3e57c6b03cefb0adf98c9098c890b131"
+    "sourceHash": "fc06da8e5f32710fa8fdbf68492645e6461fecb5495cfc2bfb4cd9f8dfbc016c"
   },
   "projects/toxic-adventure": {
     "title": "Toxic Adventure",
-    "description": "Simple platform game for android mobile phones. The objective is to collect 50 barrels of radioactive waste, the barrels appear randomly on the screen, and you have to go jumping to collect them, as you get barrels yo...",
+    "description": "A Unity Android platform game about collecting radioactive barrels across short touch-controlled levels, created as an early mobile-development experiment.",
     "body": "Simple platform game for android mobile phones. The objective is to collect 50 barrels of radioactive waste, the barrels appear randomly on the screen, and you have to go jumping to collect them, as you get barrels you go level (only 3 levels at the moment). It has very simple touch controls, a josystick to move and a button to jump, very simple menus that allow you to play again when your lives run out, and very basic sounds when jumping and obtaining the barrels. The backgrounds and the barrels are illustrations by: [https://www.instagram.com/carlosbrayda/](https://www.instagram.com/carlosbrayda/)",
     "media": [
       {
@@ -1036,11 +1036,11 @@
         "alt": "Toxic Adventure image 5"
       }
     ],
-    "sourceHash": "f25275217dd17e988675549b168f7849474f4ab715dbdeb2544f9c50bb071e48"
+    "sourceHash": "e3172e1c75e28eb1f23f297aaabcda8cafb3d0dae542b053c3828f88c331be1c"
   },
   "projects/virtual-reality-game": {
     "title": "Virtual Reality Game",
-    "description": "You have received a help message and decide to go investigate, it seems that the AI of a spaceship has become self-aware and the robots are out of control, and you only have 13 bullets to defeat them! And also somethi...",
+    "description": "A nine-day VRJam 2022 action game for Quest, where players board a rogue-AI spaceship with limited ammunition and a surreal tesseract mission.",
     "body": "You have received a help message and decide to go investigate, it seems that the AI of a spaceship has become self-aware and the robots are out of control, and you only have 13 bullets to defeat them! And also something about getting a tesseract? Good Luck! Action VR game made in 9 days for the VRJam2022. You can try it in your Oculus Quest for free on itch.io:\n\n[Play 13 Bullets in Hyperspace on itch.io](https://rustyroboz.itch.io/13-bullets-in-hyperspace)",
     "media": [
       {
@@ -1084,7 +1084,7 @@
         "alt": "Virtual Reality Game image 7"
       }
     ],
-    "sourceHash": "bc788ca3cfd404a391ccf6b09f5a1ad5097f16c7de69947bb066340bd6fdbef6"
+    "sourceHash": "4c15dc6f0525b2150380eb7dbe8ce84dbfc55f4781be4b30b1792ce6766aa335"
   },
   "projects/rusty-together": {
     "title": "RustyTogether",
