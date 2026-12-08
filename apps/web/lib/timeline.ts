@@ -234,11 +234,15 @@ export const timeline: TimelineEntry[] = [
     description:
       "A cleaning robot discovers it is inside a game. Its Narrator keeps switching genres, from platforming to kart racing, whenever the story needs a new twist.",
     media: [
+      { type: "youtube", id: "KEmongXg3zQ", title: "Gameplay trailer" },
+      { type: "youtube", id: "qXkPjkTXPfY", title: "Short trailer" },
       { type: "image", src: "/images/projects/por-el-bien-de-la-trama/portada.webp", alt: "The game’s title screen with M0P-1, the orange cleaning robot, in the background." },
     ],
     links: [
       { label: "Play", href: "https://game-experiments.sliplane.app/" },
       { label: "GitHub", href: "https://github.com/MrRobert91/game-experiments" },
+      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=KEmongXg3zQ" },
+      { label: "Short trailer", href: "https://www.youtube.com/watch?v=qXkPjkTXPfY" },
       { label: "Case study", href: "/projects/por-el-bien-de-la-trama" },
     ],
   },
