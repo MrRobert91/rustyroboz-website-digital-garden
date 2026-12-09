@@ -217,12 +217,12 @@ export const timeline: TimelineEntry[] = [
       "A narrative game based on Edwin A. Abbott’s Flatland. Explore how the world looks in one, two and three dimensions in an adaptation made with Claude, Godot and Blender.",
     media: [
       { type: "image", src: "/images/projects/flatland/espaciolandia.webp", alt: "Chapter VIII, the Square discovers three-dimensional space as he leaves the plane." },
-      { type: "youtube", id: "I0H2YCM6NJU", title: "Gameplay trailer" },
+      { type: "youtube", id: "KaKOuX9UsiY", title: "Gameplay trailer" },
     ],
     links: [
       { label: "Play", href: "https://flatworld.sliplane.app/" },
       { label: "GitHub", href: "https://github.com/MrRobert91/flatworld" },
-      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=I0H2YCM6NJU" },
+      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=KaKOuX9UsiY" },
       { label: "Case study", href: "/projects/flatland" },
     ],
   },
@@ -234,15 +234,15 @@ export const timeline: TimelineEntry[] = [
     description:
       "A cleaning robot discovers it is inside a game. Its Narrator keeps switching genres, from platforming to kart racing, whenever the story needs a new twist.",
     media: [
-      { type: "youtube", id: "KEmongXg3zQ", title: "Gameplay trailer" },
-      { type: "youtube", id: "qXkPjkTXPfY", title: "Short trailer" },
+      { type: "youtube", id: "60tS0xmDJgA", title: "Gameplay trailer" },
+      { type: "youtube", id: "-ewNahMPcaI", title: "Short trailer" },
       { type: "image", src: "/images/projects/por-el-bien-de-la-trama/portada.webp", alt: "The game’s title screen with M0P-1, the orange cleaning robot, in the background." },
     ],
     links: [
       { label: "Play", href: "https://game-experiments.sliplane.app/" },
       { label: "GitHub", href: "https://github.com/MrRobert91/game-experiments" },
-      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=KEmongXg3zQ" },
-      { label: "Short trailer", href: "https://www.youtube.com/watch?v=qXkPjkTXPfY" },
+      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=60tS0xmDJgA" },
+      { label: "Short trailer", href: "https://www.youtube.com/watch?v=-ewNahMPcaI" },
       { label: "Case study", href: "/projects/por-el-bien-de-la-trama" },
     ],
   },
@@ -255,12 +255,12 @@ export const timeline: TimelineEntry[] = [
       "A cooperative browser platformer for two: join a private room by code, help each other as small robots and coordinate a shared body. Built with AI assistance and still in progress.",
     media: [
       { type: "image", src: "/images/projects/rusty-together/cooperativo.webp", alt: "Cian and Ámbar during an online cooperative play session" },
-      { type: "youtube", id: "OVM84gUFRzw", title: "RustyTogether — real gameplay trailer" },
+      { type: "youtube", id: "YZ8FtEKaz9Y", title: "RustyTogether — real gameplay trailer" },
       { type: "image", src: "/images/projects/rusty-together/tutorial.webp", alt: "Cian at the start of the tutorial with its floating platforms" },
     ],
     links: [
       { label: "Play", href: "https://rusty-together.sliplane.app/" },
-      { label: "YouTube", href: "https://youtu.be/OVM84gUFRzw" },
+      { label: "YouTube", href: "https://youtu.be/YZ8FtEKaz9Y" },
       { label: "GitHub", href: "https://github.com/MrRobert91/Rusty-Together" },
       { label: "Case study", href: "/projects/rusty-together" },
     ],
@@ -293,6 +293,7 @@ export const timeline: TimelineEntry[] = [
     description:
       "A 3D browser platforming adventure where five monster forms change how you move, fight and explore, with desktop and touch controls.",
     media: [
+      { type: "youtube", id: "o5cy8uLR01w", title: "Gameplay trailer" },
       { type: "image", src: "/images/projects/metamorfosis/valley-gameplay.gif", alt: "Animated gameplay in El Valle de los Colosos" },
       { type: "image", src: "/images/projects/metamorfosis/stained-glass-gameplay.gif", alt: "Animated gameplay in Catedral de Vitral" },
       { type: "image", src: "/images/projects/metamorfosis/valley-gameplay.webp", alt: "El Valle de los Colosos during gameplay" },
@@ -302,6 +303,7 @@ export const timeline: TimelineEntry[] = [
     links: [
       { label: "Play", href: "https://ai-game-test.sliplane.app/" },
       { label: "GitHub", href: "https://github.com/MrRobert91/AI-Game-Test" },
+      { label: "Gameplay trailer", href: "https://www.youtube.com/watch?v=o5cy8uLR01w" },
       { label: "Case study", href: "/projects/metamorfosis" },
     ],
   },
