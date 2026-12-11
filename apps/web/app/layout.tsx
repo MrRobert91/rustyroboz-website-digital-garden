@@ -2,6 +2,7 @@ import { getTranslation } from "@/lib/i18n/server";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import localFont from "next/font/local";
+import Script from "next/script";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { siteConfig } from "@/lib/site-config";
@@ -82,6 +83,12 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         className={`${spaceGrotesk.variable} ${plexSerif.variable} ${caveat.variable} ${jetbrainsMono.variable} font-display`}
       >
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+        <Script
+          src="https://cloud.umami.is/script.js"
+          strategy="afterInteractive"
+          data-website-id="9f958768-5f44-4a68-acfd-d97c089e02bf"
+          data-domains="rustyrobozlabs.com,www.rustyrobozlabs.com"
+        />
         <a className="skip-link" href="#main-content">
           {t("Skip to main content")}
         </a>
