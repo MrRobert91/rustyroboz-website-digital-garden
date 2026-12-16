@@ -32,7 +32,9 @@ export function NewsletterSignup({ newsletter, locale }: { newsletter: Newslette
     <section aria-labelledby={headingId} className="mt-8 max-w-xl rounded-2xl border border-control-border bg-card p-4 sm:p-6">
       <h2 className="text-xl font-semibold text-foreground" id={headingId}>{title}</h2>
       <p className="mt-2 text-sm text-muted-foreground">{description}</p>
-      <div className="ml-embedded mt-3 min-w-0" data-form={embed} />
+      {/* MailerLite injects a duplicate h4 after hydration. The localized h2 above
+          already names the section; keep the provider's form and success message. */}
+      <div className="ml-embedded mt-3 min-w-0 [&_.ml-form-embedContent>h4]:hidden" data-form={embed} />
       <a className="text-link mt-2 inline-flex min-h-11 items-center text-sm" href={`https://preview.mailerlite.io/forms/${mailerLiteAccount}/${share}/share`}>
         {messages[locale].open}
       </a>
