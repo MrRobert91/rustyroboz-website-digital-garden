@@ -81,7 +81,7 @@ export function ContentDetailPage({ item, related }: ContentDetailPageProps) {
         <div className="max-w-3xl">
           <MdxRenderer source={item.body} />
           {item.collection === "projects" && item.slug === "flatland" ? (
-            <NewsletterSignup locale={item.language} newsletter="flatland" />
+            <NewsletterSignup newsletter="flatland" />
           ) : null}
           {images.length ? (
             <div className="mt-14">
