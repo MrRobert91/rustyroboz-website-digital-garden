@@ -1,5 +1,4 @@
 type Newsletter = "general" | "flatland";
-type Locale = "en" | "es";
 
 // Public MailerLite forms; the signup copy and opt-in settings live in MailerLite.
 const forms = {
@@ -7,7 +6,7 @@ const forms = {
   flatland: { title: "Flatland updates signup", id: "207008688759637945" },
 } satisfies Record<Newsletter, { title: string; id: string }>;
 
-export function NewsletterSignup({ newsletter }: { newsletter: Newsletter; locale: Locale }) {
+export function NewsletterSignup({ newsletter }: { newsletter: Newsletter }) {
   const { title, id } = forms[newsletter];
 
   return (
