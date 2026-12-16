@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { ContentCard } from "@/components/content-card";
 import { MdxRenderer } from "@/components/mdx-renderer";
+import { NewsletterSignup } from "@/components/newsletter-signup";
 import { TimelineMedia } from "@/components/timeline-media";
 import { getContentHref, type ContentItem } from "@/lib/content";
 
@@ -79,6 +80,9 @@ export function ContentDetailPage({ item, related }: ContentDetailPageProps) {
       <div className="grid gap-14 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="max-w-3xl">
           <MdxRenderer source={item.body} />
+          {item.collection === "projects" && item.slug === "flatland" ? (
+            <NewsletterSignup locale={item.language} newsletter="flatland" />
+          ) : null}
           {images.length ? (
             <div className="mt-14">
               <p className="text-sm font-semibold uppercase tracking-[0.24em] text-accent">{t("Gallery")}</p>
