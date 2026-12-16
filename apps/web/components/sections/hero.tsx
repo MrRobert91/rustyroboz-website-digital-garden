@@ -4,6 +4,7 @@ import { useTranslation } from "@/components/language-provider";
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { NewsletterSignup } from "@/components/newsletter-signup";
 import { Reveal } from "@/components/reveal";
 import { CoffeeRing, Doodle, Squiggle, Sticky, Tape } from "@/components/notebook";
 import { WireframeRoboz } from "@/components/widgets/wireframe-roboz";
@@ -12,7 +13,7 @@ import { cn } from "@/lib/utils";
 
 /** Screen 01 — Cover / Hero. Notebook front page. */
 export function Hero() {
-  const { t } = useTranslation();
+  const { locale, t } = useTranslation();
   return (
     <section className="dotted-paper relative overflow-hidden border-b border-border/80">
       {/* taped corners */}
@@ -49,6 +50,7 @@ export function Hero() {
                 "Currently interested in Machine Learning, Computer Vision, Agentic AI, Quantum Computing, Robotics, Game Development and Technology in general.",
               )}
             </p>
+            <NewsletterSignup locale={locale} newsletter="general" />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <Link
                 className={cn(buttonVariants({ variant: "default" }), "w-full justify-center sm:w-auto")}
