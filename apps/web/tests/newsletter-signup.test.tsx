@@ -1,15 +1,16 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 
 describe("newsletter widgets", () => {
   it.each([
-    ["general", "es", "Novedades de Rusty Roboz Labs", "b2ISVB", "207008691769050129"],
-    ["flatland", "en", "Flatland updates", "nGy00b", "207008688759637945"],
-  ] as const)("renders the %s form in %s with a hosted fallback", (newsletter, locale, heading, embed, share) => {
-    const { container } = render(<NewsletterSignup newsletter={newsletter} locale={locale} />);
-    expect(screen.getByRole("region", { name: heading })).toBeVisible();
-    expect(container.querySelector(".ml-embedded")).toHaveAttribute("data-form", embed);
-    expect(screen.getByRole("link")).toHaveAttribute("href", `https://preview.mailerlite.io/forms/2144562/${share}/share`);
+    ["general", "es", "Rusty Roboz Labs newsletter signup", "207008691769050129"],
+    ["flatland", "en", "Flatland updates signup", "207008688759637945"],
+  ] as const)("renders the %s form inline in the %s site without a separate link", (newsletter, locale, title, id) => {
+    render(<NewsletterSignup newsletter={newsletter} locale={locale} />);
+    const section = screen.getByRole("region", { name: title });
+    expect(section).toHaveAttribute("lang", "en");
+    expect(within(section).getByTitle(title)).toHaveAttribute("src", `https://preview.mailerlite.io/forms/2144562/${id}/share`);
+    expect(within(section).queryByRole("link")).not.toBeInTheDocument();
   });
 });
