@@ -11,7 +11,7 @@ export function NewsletterSignup({ newsletter }: { newsletter: Newsletter; local
   const { title, id } = forms[newsletter];
 
   return (
-    <section aria-label={title} lang="en" className="mt-8 w-full max-w-xl">
+    <section aria-label={title} lang="en" className="mt-8 w-full max-w-[400px]">
       {/* An independent inline document loads on every navigation. The universal
           MailerLite script only scans for form placeholders on initial load. */}
       <iframe
